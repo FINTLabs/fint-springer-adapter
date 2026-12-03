@@ -47,7 +47,7 @@ dependencies {
     implementation(kotlin("stdlib"))
     implementation(kotlin("reflect"))
     implementation("com.google.guava:guava:33.8.0-jre")
-    implementation("net.datafaker:datafaker:2.7.0")
+    implementation("net.datafaker:datafaker:3.0.0")
     implementation("org.apache.commons:commons-lang3:3.22.0")
     implementation("commons-beanutils:commons-beanutils:1.11.0")
     implementation("org.apache.jena:jena-arq:6.3.0")
@@ -80,7 +80,7 @@ dependencies {
     testImplementation("cglib:cglib-nodep:3.3.0")
     testImplementation("org.spockframework:spock-spring:2.5-groovy-6.0")
     testImplementation("org.spockframework:spock-core:2.5-groovy-6.0")
-    testImplementation("org.apache.groovy:groovy:6.0.0")
+    testImplementation("org.apache.groovy:groovy:6.0.1")
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation(kotlin("test"))
 }
