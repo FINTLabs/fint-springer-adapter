@@ -47,7 +47,7 @@ dependencies {
     implementation(kotlin("stdlib"))
     implementation(kotlin("reflect"))
     implementation("com.google.guava:guava:33.8.0-jre")
-    implementation("net.datafaker:datafaker:2.7.0")
+    implementation("net.datafaker:datafaker:3.0.0")
     implementation("org.apache.commons:commons-lang3:3.22.0")
     implementation("commons-beanutils:commons-beanutils:1.11.0")
     implementation("org.apache.jena:jena-arq:6.3.0")
