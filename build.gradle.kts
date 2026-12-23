@@ -1,7 +1,7 @@
 import com.github.benmanes.gradle.versions.updates.DependencyUpdatesTask
 
 plugins {
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
     kotlin("jvm") version "2.5.0"
     kotlin("plugin.spring") version "2.5.0"
@@ -50,7 +50,7 @@ dependencies {
     implementation("net.datafaker:datafaker:3.0.0")
     implementation("org.apache.commons:commons-lang3:3.22.0")
     implementation("commons-beanutils:commons-beanutils:1.11.0")
-    implementation("org.apache.jena:jena-arq:6.3.0")
+    implementation("org.apache.jena:jena-arq:6.4.0")
     implementation("org.jooq:jool-java-8:0.9.16")
 
     compileOnly("org.projectlombok:lombok:1.18.48")
@@ -80,7 +80,7 @@ dependencies {
     testImplementation("cglib:cglib-nodep:3.3.0")
     testImplementation("org.spockframework:spock-spring:2.5-groovy-6.0")
     testImplementation("org.spockframework:spock-core:2.5-groovy-6.0")
-    testImplementation("org.apache.groovy:groovy:6.0.1")
+    testImplementation("org.apache.groovy:groovy:6.0.2")
     testImplementation("org.springframework.boot:spring-boot-starter-test")
     testImplementation(kotlin("test"))
 }
